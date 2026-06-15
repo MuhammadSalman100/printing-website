@@ -88,12 +88,12 @@ export default function Header({ currentPage, setCurrentPage }) {
             >
               <img
                 src={ASSETS.logo}
-                alt="Digital Screen Printing"
+                alt="Custom Digital Screen Printing"
                 className="h-10 md:h-14 object-contain group-hover:scale-105 transition-all duration-300"
               />
               <div className="flex flex-col items-start leading-none">
                 <span className="text-lg md:text-xl font-black tracking-wider font-display text-white">
-                  Digital Screen Printing
+                  Custom Digital Screen Printing
                 </span>
                 <span className="text-[9px] md:text-xs font-bold tracking-widest text-brand-yellow mt-1 uppercase">
                   Fast and Affordable

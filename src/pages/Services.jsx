@@ -88,8 +88,8 @@ export default function Services({ setCurrentPage }) {
             <h2 className="text-3xl md:text-5xl font-black font-display tracking-tight text-brand-black mt-6 mb-6 uppercase">
               A Superior Method to Print
             </h2>
-            <p className="text-gray-600 leading-relaxed text-base">
-              At El Heredero, we offer a wide range of professional printing and embroidery services to meet your business or personal needs. From custom embroidery for apparel to eye-catching printed logos, we’ve got the tools, expertise, and passion to bring your ideas to life. Explore our comprehensive list of services below:
+            <p className="text-gray-600 leading-relaxed text-base font-semibold">
+              At Custom Digital Screen Printing, we offer a wide range of professional printing and embroidery services to meet your business or personal needs. From custom embroidery for apparel to eye-catching printed logos, we’ve got the tools, expertise, and passion to bring your ideas to life. Explore our comprehensive list of services below:
             </p>
           </div>
 

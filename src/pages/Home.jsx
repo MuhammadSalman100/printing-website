@@ -18,7 +18,7 @@ function Counter({ value, suffix = '', duration = 2 }) {
 
       const totalMiliseconds = duration * 1000;
       const incrementTime = Math.max(Math.floor(totalMiliseconds / end), 20);
-      
+
       const timer = setInterval(() => {
         start += Math.ceil(end / (totalMiliseconds / incrementTime));
         if (start >= end) {
@@ -79,12 +79,12 @@ export default function Home({ setCurrentPage }) {
 
   return (
     <div className="w-full bg-[#f8f9fa] text-brand-black overflow-hidden">
-      
+
       {/* 1. HERO & ABOUT US COMBINED SECTION */}
       <section className="relative w-full min-h-[90vh] py-20 flex items-center justify-center bg-brand-black text-white">
         {/* Looping Background Video */}
         <div className="absolute inset-0 z-0">
-          <video 
+          <video
             src={ASSETS.videos.heroBackground}
             autoPlay
             loop
@@ -96,7 +96,7 @@ export default function Home({ setCurrentPage }) {
         </div>
 
         <div className="relative z-20 max-w-7xl mx-auto px-4 md:px-8 w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
-          
+
           {/* Left Column: Welcome Video & Brand Heading */}
           <motion.div
             initial={{ opacity: 0, x: -60 }}
@@ -105,7 +105,7 @@ export default function Home({ setCurrentPage }) {
             transition={{ duration: 0.8 }}
             className="flex flex-col items-start text-left"
           >
-            <motion.span 
+            <motion.span
               initial={{ scale: 0.8, opacity: 0 }}
               whileInView={{ scale: 1, opacity: 1 }}
               transition={{ type: "spring", delay: 0.1 }}
@@ -114,13 +114,13 @@ export default function Home({ setCurrentPage }) {
               Welcome to
             </motion.span>
             <h1 className="text-white text-5xl md:text-7xl font-black font-display tracking-tight leading-none mb-2">
-              El Heredero<br />
-              <span className="text-brand-yellow">Printing LLC</span>
+              Digital Screen Printing <br />
+              <span className="text-brand-yellow">LLC</span>
             </h1>
             <p className="text-gray-300 font-display font-bold text-lg md:text-xl uppercase tracking-widest mb-6">
-              Services in Vallejo
+              Services in California and Nearby Areas
             </p>
-            
+
             {/* Review Badge */}
             <div className="flex items-center gap-3 bg-brand-dark/80 border border-gray-800 p-3 rounded-lg mb-8 shadow-lg">
               <div className="flex items-center text-brand-yellow">
@@ -155,22 +155,22 @@ export default function Home({ setCurrentPage }) {
             <span className="text-brand-yellow font-display font-black text-xs uppercase tracking-widest mb-2">
               About Us
             </span>
-            
+
             {/* Magazine floating image */}
             <div className="w-full flex justify-center lg:justify-start mb-6">
-              <img 
-                src={ASSETS.images.magazineMockup} 
-                alt="El Heredero Mockups" 
+              <img
+                src={ASSETS.images.magazineMockup}
+                alt="El Heredero Mockups"
                 className="h-44 md:h-52 object-contain animate-float"
               />
             </div>
 
             <h2 className="text-3xl md:text-4xl font-black font-display tracking-tight text-white mb-6 leading-tight">
-              Your Premier Printing &amp; Embroidery Service in Vallejo
+              Your Premier Printing &amp; Embroidery Services in California and Nearby Areas
             </h2>
             <div className="text-gray-300 space-y-4 text-sm md:text-base leading-relaxed mb-10">
               <p>
-                At El Heredero, we are dedicated to providing top-tier printing and embroidery services that meet your every need. With over five years of industry experience, we’ve built a reputation for excellence, delivering high-quality custom solutions for businesses, teams, and individuals across Vallejo and beyond.
+                At Digital Screen Printing, we are dedicated to providing top-tier printing and embroidery services that meet your every need. With over five years of industry experience, we’ve built a reputation for excellence, delivering high-quality custom solutions for businesses, teams, and individuals across Vallejo and beyond.
               </p>
               <p>
                 Whether you're looking to create custom t-shirts for a special event, professional embroidery for your company's uniforms, or unique printed items for your next promotional campaign, we've got you covered. Our commitment to quality, affordability, and exceptional customer service sets us apart from the rest.
@@ -246,7 +246,7 @@ export default function Home({ setCurrentPage }) {
                   <span className="text-brand-yellow">{s.percent}%</span>
                 </div>
                 <div className="w-full h-3 bg-brand-dark/80 rounded-full overflow-hidden border border-gray-800">
-                  <motion.div 
+                  <motion.div
                     initial={{ width: 0 }}
                     whileInView={{ width: `${s.percent}%` }}
                     viewport={{ once: true }}
@@ -272,7 +272,7 @@ export default function Home({ setCurrentPage }) {
                 A Superior Method to Print
               </h2>
             </div>
-            <button 
+            <button
               onClick={() => { setCurrentPage('services'); window.scrollTo(0, 0); }}
               className="w-fit bg-brand-blue hover:bg-brand-blue-hover text-white px-6 py-3 rounded font-display font-bold text-xs uppercase tracking-widest transition-all duration-300 hover:scale-105 shrink-0"
             >
@@ -293,7 +293,7 @@ export default function Home({ setCurrentPage }) {
                 onClick={() => { setCurrentPage('services'); window.scrollTo(0, 0); }}
               >
                 {/* Background Card Image */}
-                <div 
+                <div
                   className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
                   style={{ backgroundImage: `url('${srv.image}')` }}
                 />
@@ -337,8 +337,8 @@ export default function Home({ setCurrentPage }) {
               onClick={() => openLightbox(index)}
               className="relative aspect-[9/16] rounded-lg overflow-hidden shadow-lg cursor-pointer group bg-brand-dark"
             >
-              <img 
-                src={photo.url} 
+              <img
+                src={photo.url}
                 alt={photo.title}
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
@@ -356,7 +356,7 @@ export default function Home({ setCurrentPage }) {
       <section className="relative py-24 flex items-center justify-center bg-brand-black text-white overflow-hidden min-h-[600px]">
         {/* Background video */}
         <div className="absolute inset-0 z-0">
-          <video 
+          <video
             src={ASSETS.videos.testimonialsBackground}
             autoPlay
             loop
@@ -377,7 +377,7 @@ export default function Home({ setCurrentPage }) {
                 Reviews From Clients
               </h2>
             </div>
-            <button 
+            <button
               onClick={() => { setCurrentPage('contact'); window.scrollTo(0, 0); }}
               className="w-fit bg-brand-blue hover:bg-brand-yellow hover:text-brand-black text-white px-6 py-3 rounded font-display font-bold text-xs uppercase tracking-widest transition-all duration-300 hover:scale-105 shrink-0"
             >
@@ -410,8 +410,8 @@ export default function Home({ setCurrentPage }) {
 
                 {/* Profile Meta */}
                 <div className="flex items-center gap-3 border-t border-gray-800 pt-4 mt-auto">
-                  <img 
-                    src={t.avatar} 
+                  <img
+                    src={t.avatar}
                     alt={t.name}
                     className="w-12 h-12 rounded-full object-cover border-2 border-brand-yellow/30"
                   />
@@ -429,7 +429,7 @@ export default function Home({ setCurrentPage }) {
       {/* 6. WHY CHOOSE US SECTION */}
       <section className="py-24 bg-white text-brand-black">
         <div className="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-          
+
           {/* Left Column: Image Slideshow with shape_Asset-15 */}
           <div className="relative w-full aspect-video md:aspect-[4/3] max-w-lg mx-auto rounded-xl overflow-hidden shadow-2xl bg-brand-dark">
             <AnimatePresence mode="wait">
@@ -444,12 +444,12 @@ export default function Home({ setCurrentPage }) {
               />
             </AnimatePresence>
             <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
-            
+
             {/* Overlapping floating shape */}
             <div className="absolute -bottom-4 -left-4 w-40 h-20 opacity-90 z-25 pointer-events-none animate-bounce" style={{ animationDuration: '6s' }}>
-              <img 
-                src={ASSETS.images.shapeAsset15} 
-                alt="" 
+              <img
+                src={ASSETS.images.shapeAsset15}
+                alt=""
                 className="w-full h-full object-contain"
               />
             </div>
@@ -499,13 +499,13 @@ export default function Home({ setCurrentPage }) {
             Quality isn’t a demonstration, it is a propensity
           </h2>
           <div className="flex flex-wrap gap-4 justify-center">
-            <button 
+            <button
               onClick={() => { setCurrentPage('services'); window.scrollTo(0, 0); }}
               className="bg-brand-blue hover:bg-brand-blue-hover text-white px-8 py-4 rounded-lg font-display font-bold text-sm tracking-wider uppercase transition-all duration-300 shadow-lg"
             >
               Our Services
             </button>
-            <button 
+            <button
               onClick={() => { setCurrentPage('contact'); window.scrollTo(0, 0); }}
               className="bg-transparent hover:bg-white/10 text-white border-2 border-white/20 hover:border-white px-8 py-4 rounded-lg font-display font-bold text-sm tracking-wider uppercase transition-all duration-300"
             >
@@ -516,12 +516,12 @@ export default function Home({ setCurrentPage }) {
       </section>
 
       {/* Lightbox for homepage showcase */}
-      <Lightbox 
-        images={projectPhotos} 
-        isOpen={lightboxOpen} 
-        onClose={() => setLightboxOpen(false)} 
-        currentIndex={lightboxIndex} 
-        setCurrentIndex={setLightboxIndex} 
+      <Lightbox
+        images={projectPhotos}
+        isOpen={lightboxOpen}
+        onClose={() => setLightboxOpen(false)}
+        currentIndex={lightboxIndex}
+        setCurrentIndex={setLightboxIndex}
       />
 
     </div>

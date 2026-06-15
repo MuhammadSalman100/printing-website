@@ -47,28 +47,37 @@ export default function About({ setCurrentPage }) {
               About Us
             </span>
             <h2 className="text-3xl md:text-5xl font-black font-display tracking-tight text-brand-black mt-6 mb-6 leading-tight">
-              Crafting Custom Designs with Precision and Passion
+              About Us
             </h2>
-            <p className="text-gray-600 leading-relaxed text-base mb-10">
-              At El Heredero, we specialize in high-quality printing and embroidery services, tailored to bring your ideas to life. Based in Vallejo, we’ve spent over five years perfecting our craft and delivering exceptional results for businesses, organizations, and individuals alike. Our dedication to quality, combined with our eye for detail, has made us a trusted partner for custom apparel, promotional items, and more.
-            </p>
+            <div className="text-gray-600 space-y-4 text-base mb-8">
+              <p className="font-semibold text-lg text-brand-blue">
+                At Custom Digital Screen Printing, we specialize in high-quality custom apparel and promotional products for businesses, teams, events, and brands.
+              </p>
+              <p>
+                With 6 years of experience in the custom printing industry, we are committed to delivering professional work, fast turnaround times, and excellent customer service.
+              </p>
+            </div>
 
-            {/* Metric features grid */}
-            <div className="grid grid-cols-2 gap-4">
-              {[
-                { title: "Variety Size", icon: Image },
-                { title: "Free Cutting", icon: Scissors },
-                { title: "Best Quality", icon: Gem },
-                { title: "Trusted Service", icon: ThumbsUp }
-              ].map((f, i) => (
-                <div 
-                  key={i} 
-                  className="border border-gray-200 p-4 rounded-xl flex flex-col items-center justify-center text-center hover:border-brand-blue/30 transition-colors group"
-                >
-                  <f.icon className="text-brand-blue mb-2 group-hover:scale-110 transition-transform" size={24} />
-                  <span className="font-display font-black text-xs text-brand-black uppercase tracking-wider">{f.title}</span>
-                </div>
-              ))}
+            {/* We Offer Grid */}
+            <div className="mb-8 bg-gray-50 border border-gray-100 p-6 rounded-xl text-left">
+              <h4 className="font-display font-black text-sm text-brand-black uppercase tracking-wider mb-4 border-b border-gray-200 pb-2">We Offer:</h4>
+              <ul className="grid grid-cols-1 md:grid-cols-2 gap-2 text-gray-600 text-sm font-semibold">
+                <li className="flex items-center gap-2"><span>✔️</span> Screen Printing</li>
+                <li className="flex items-center gap-2"><span>✔️</span> Embroidery</li>
+                <li className="flex items-center gap-2"><span>✔️</span> T-Shirts &amp; Hoodies</li>
+                <li className="flex items-center gap-2"><span>✔️</span> Polo Shirts</li>
+                <li className="flex items-center gap-2"><span>✔️</span> Caps &amp; Beanies</li>
+                <li className="flex items-center gap-2"><span>✔️</span> Yard Signs</li>
+                <li className="flex items-center gap-2"><span>✔️</span> Business Cards</li>
+                <li className="flex items-center gap-2"><span>✔️</span> Stickers &amp; Magnets</li>
+                <li className="flex items-center gap-2 md:col-span-2"><span>✔️</span> And Much More!</li>
+              </ul>
+            </div>
+
+            <div className="space-y-2 mb-10 text-sm font-black text-brand-blue flex flex-col items-start">
+              <span className="flex items-center gap-2">💯 100% Recommended</span>
+              <span className="flex items-center gap-2">📍 Serving California &amp; surrounding areas</span>
+              <span className="text-gray-400 font-normal italic mt-2">Thank you for supporting our small business!</span>
             </div>
           </motion.div>
 
@@ -82,7 +91,7 @@ export default function About({ setCurrentPage }) {
           >
             <img 
               src={ASSETS.images.magazineMockup} 
-              alt="El Heredero Floating Mockup"
+              alt="Custom Digital Screen Printing Mockup"
               className="w-full max-w-md object-contain animate-float"
             />
           </motion.div>
@@ -105,8 +114,8 @@ export default function About({ setCurrentPage }) {
           <h2 className="text-3xl md:text-5xl font-black font-display text-white tracking-tight mb-6 uppercase">
             Our Mission
           </h2>
-          <p className="text-gray-300 text-base md:text-lg leading-relaxed max-w-3xl mx-auto">
-            Our mission is to deliver the highest quality printing and embroidery services with a focus on precision, creativity, and customer satisfaction. We believe that every project, no matter how big or small, deserves our full attention and expertise. Our goal is to help you make a statement with custom designs that reflect your personality or brand.
+          <p className="text-gray-300 text-base md:text-lg leading-relaxed max-w-3xl mx-auto font-semibold">
+            Our mission is to help businesses stand out with professional custom products that represent their brand with quality and style.
           </p>
         </div>
       </section>
@@ -125,7 +134,7 @@ export default function About({ setCurrentPage }) {
               allowFullScreen="" 
               loading="lazy" 
               referrerPolicy="no-referrer-when-downgrade"
-              title="Vallejo Workshop Location"
+              title="California Service Area"
             />
           </div>
 
@@ -144,14 +153,12 @@ export default function About({ setCurrentPage }) {
               </div>
               <div>
                 <h4 className="font-display font-black text-lg text-brand-black uppercase tracking-wider">Location</h4>
-                <p className="text-gray-600 mt-2 text-sm md:text-base leading-relaxed">
-                  1740 Broadway St,<br />
-                  Vallejo, CA 94589
+                <p className="text-gray-600 mt-2 text-sm md:text-base leading-relaxed font-semibold">
+                  Serving California &amp; surrounding areas
                 </p>
               </div>
             </div>
           </div>
-
         </div>
       </section>
 

@@ -15,13 +15,13 @@ export default function App() {
   // Page title dynamic SEO update & dynamic favicon rerouting
   useEffect(() => {
     const pageTitles = {
-      home: "Printing & Embroidery Services Vallejo • El Heredero Printing LLC",
-      about: "About Our Vallejo Print Shop • El Heredero Printing LLC",
-      services: "Embroidery, Sublimation & Decals • El Heredero Printing LLC",
-      gallery: "Our Custom Print Portfolio Showcase • El Heredero Printing LLC",
-      contact: "Get a Free Printing Estimate Vallejo • El Heredero Printing LLC"
+      home: "Custom Digital Screen Printing • High Quality Custom Apparel & Signs",
+      about: "About Us • Custom Digital Screen Printing",
+      services: "Embroidery, Screen Printing & Banner Services • Custom Digital Screen Printing",
+      gallery: "Our Custom Print & Embroidery Portfolio • Custom Digital Screen Printing",
+      contact: "Get a Free Custom Printing Quote • Custom Digital Screen Printing"
     };
-    document.title = pageTitles[currentPage] || "El Heredero Printing LLC";
+    document.title = pageTitles[currentPage] || "Custom Digital Screen Printing";
 
     // Set the favicon dynamically
     const faviconLink = document.querySelector("link[rel~='icon']");

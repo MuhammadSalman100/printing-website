@@ -163,7 +163,7 @@ export default function Contact({ setCurrentPage }) {
               Get In Touch
             </span>
             <p className="text-gray-600 leading-relaxed text-sm md:text-base mt-6 mb-10">
-              Whether you’re looking to create custom apparel for a corporate event, sports team, or personal project, El Heredero is here to help. Contact us today and let’s start creating something amazing together!
+              Whether you’re looking to create custom apparel for a corporate event, sports team, or personal project, Custom Digital Screen Printing is here to help. Contact us today and let’s start creating something amazing together!
             </p>
 
             {/* Quote Form */}
@@ -321,7 +321,7 @@ export default function Contact({ setCurrentPage }) {
                   <div>
                     <h3 className="font-display font-black text-2xl text-brand-black uppercase tracking-wider mb-2">Quote Sent</h3>
                     <p className="text-gray-500 text-sm md:text-base leading-relaxed">
-                      Thank you for contacting El Heredero Printing LLC. Our graphic engineers are reviewing your message and files. We will be in touch with pricing details within 1 business day.
+                      Thank you for contacting Custom Digital Screen Printing LLC. Our graphic engineers are reviewing your message and files. We will be in touch with pricing details within 1 business day.
                     </p>
                   </div>
                   <button 
@@ -345,7 +345,7 @@ export default function Contact({ setCurrentPage }) {
               allowFullScreen="" 
               loading="lazy" 
               referrerPolicy="no-referrer-when-downgrade"
-              title="Vallejo Workshop Location"
+              title="California Service Area"
             />
           </div>
 

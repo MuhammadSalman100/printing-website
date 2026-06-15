@@ -27,20 +27,20 @@ export default function Footer({ setCurrentPage }) {
           >
             <img 
               src={ASSETS.logo} 
-              alt="El Heredero Printing LLC" 
+              alt="Custom Digital Screen Printing LLC" 
               className="h-12 object-contain group-hover:scale-105 transition-all duration-300"
             />
             <div className="flex flex-col items-start leading-none">
               <span className="text-lg font-black tracking-wider font-display text-white">
-                EL HEREDERO
+                CUSTOM DIGITAL
               </span>
               <span className="text-[9px] font-bold tracking-widest text-brand-yellow mt-1 uppercase">
-                Printing & Embroidery
+                Screen Printing
               </span>
             </div>
           </div>
-          <p className="text-sm text-gray-400 leading-relaxed mt-2">
-            At El Heredero, we are dedicated to providing top-tier printing and embroidery services that meet your every need. With over five years of industry experience, we’ve built a reputation for excellence.
+          <p className="text-sm text-gray-400 leading-relaxed mt-2 font-semibold">
+            At Custom Digital Screen Printing, we specialize in high-quality custom apparel and promotional products. With 6 years of industry experience, we represent your brand with quality and style.
           </p>
           <div className="flex items-center gap-3 mt-4">
             <a href="https://www.facebook.com/luis.amezcua.942" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-full bg-brand-dark flex items-center justify-center hover:bg-brand-yellow hover:text-brand-black text-gray-400 transition-colors" aria-label="Facebook">
@@ -132,8 +132,8 @@ export default function Footer({ setCurrentPage }) {
             </li>
             <li className="flex items-start gap-2.5">
               <MapPin size={16} className="text-brand-yellow shrink-0 mt-0.5" />
-              <span className="leading-relaxed">
-                1740 Broadway St,<br />Vallejo, CA 94589
+              <span className="leading-relaxed font-semibold">
+                Serving California &amp;<br />surrounding areas
               </span>
             </li>
           </ul>
@@ -144,7 +144,7 @@ export default function Footer({ setCurrentPage }) {
       {/* Footer Bottom */}
       <div className="max-w-7xl mx-auto px-4 md:px-8 border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
         <div>
-          &copy; {new Date().getFullYear()} El Heredero Printing LLC. All Rights Reserved.
+          &copy; {new Date().getFullYear()} Custom Digital Screen Printing LLC. All Rights Reserved.
         </div>
         <div className="flex gap-6">
           <a href="#" className="hover:text-gray-300 transition-colors">Privacy Policy</a>

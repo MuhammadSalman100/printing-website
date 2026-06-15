@@ -54,7 +54,7 @@ export default function Lightbox({ isOpen, onClose, images, currentIndex, setCur
               {currentItem.category || 'Project Detail'}
             </span>
             <h3 className="text-lg font-semibold tracking-wide font-sans mt-0.5">
-              {currentItem.title || 'El Heredero Project'}
+              {currentItem.title || 'Custom Digital Screen Printing Project'}
             </h3>
           </div>
           <div className="flex items-center gap-4">
