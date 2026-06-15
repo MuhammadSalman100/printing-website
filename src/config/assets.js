@@ -2,17 +2,17 @@
 
 export const ASSETS = {
   // Brand Logo and Favicon
-  logo: "/images/logo.png", 
+  logo: "/images/logo.jpeg",
   favicon: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/ImportedPhoto_1730327156596-e1730387173912-150x150.png",
-  
+
   // Background & Decorative Videos
   videos: {
     heroBackground: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/Printing-and-Embroidery.mp4",
-    heroSide: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/WhatsApp-Video-2024-08-30-at-8.38.47-AM.mp4",
+    heroSide: "/images/WhatsApp Video 2026-06-12 at 3.14.22 PM.mp4",
     testimonialsBackground: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/Sewing-Machine-Sewing-Stitches-Sewing-Needle-by-Denys-Hrishyn-%E2%80%93-Stock-Footage_2-1.mp4",
     footerBackground: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/1.mov"
   },
-  
+
   // Floating design shapes & masks
   images: {
     magazineMockup: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/Magazine-Mockup-V01-Floating.png",
@@ -24,7 +24,7 @@ export const ASSETS = {
     shapeAsset16: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/shape_Asset-16.png",
     shapeAsset17: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/shape_Asset-17.png",
   },
-  
+
   // Home Page Specific Assets
   home: {
     howItWorksSlides: [
@@ -40,11 +40,11 @@ export const ASSETS = {
       "https://elherederoprintingllc.com/wp-content/uploads/2024/09/eecfe0bb-79e1-49ee-9761-bda644756473.jpg"
     ],
     projectPhotos: [
-      { url: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/f48016f3-27e4-4964-ab5b-9e30ff7e590a.jpg", title: "Embroidered Custom Headwear" },
-      { url: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/bede333e-f4c0-41cc-90b8-36602b4a3945.jpg", title: "Premium Die-Cut Stickers" },
-      { url: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/fe378f83-e494-440c-9b6c-424dbe441ea8.jpg", title: "Company Vehicle Wrap" },
-      { url: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/15288318-0665-44a9-887f-7ace8c6cfda2.jpg", title: "Special Event Print Signs" },
-      { url: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/9337a574-2009-482c-a70a-01a0fb405acd.jpg", title: "Polo Uniform Embroidery" }
+      { url: "/images/WhatsApp Image 2026-06-12 at 3.14.23 PM (2).jpeg", title: "Embroidered Custom Headwear" },
+      { url: "/images/WhatsApp Image 2026-06-12 at 3.14.24 PM (1).jpeg", title: "Premium Die-Cut Stickers" },
+      { url: "/images/WhatsApp Image 2026-06-12 at 3.14.26 PM (3).jpeg", title: "Company Vehicle Wrap" },
+      { url: "/images/WhatsApp Image 2026-06-12 at 3.14.24 PM (3).jpeg", title: "Special Event Print Signs" },
+      { url: "/images/WhatsApp Image 2026-06-12 at 3.14.25 PM.jpeg", title: "Polo Uniform Embroidery" }
     ],
     servicesShowcase: [
       {
@@ -66,7 +66,7 @@ export const ASSETS = {
     testimonials: [
       {
         title: "Best print quality",
-        text: "El Heredero took our business uniforms to the next level. Their embroidery is flawless, and the customer service is top-notch!",
+        text: "Digital Screen Printing took our business uniforms to the next level. Their embroidery is flawless, and the customer service is top-notch!",
         name: "Maria G., Vallejo",
         job: "Teacher",
         avatar: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/thankful-and-relieved-happy-woman-holding-hands-in-JXMX2YZ-copy.jpg",
@@ -74,7 +74,7 @@ export const ASSETS = {
       },
       {
         title: "Best service ever",
-        text: "El Heredero took our promotional event to the next level with their custom printing services. The shirts and bags they created were a hit with our attendees.",
+        text: "Digital Screen Printing took our promotional event to the next level with their custom printing services. The shirts and bags they created were a hit with our attendees.",
         name: "Paula Deans",
         job: "Mother",
         avatar: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/lifestyle-concept-close-up-portrait-young-beauti-NF9KU3S-copy.jpg",
@@ -90,12 +90,12 @@ export const ASSETS = {
       }
     ]
   },
-  
+
   // About Page Specific Assets
   about: {
     heroBackground: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/icon_6.png",
   },
-  
+
   // Services Page Specific Assets
   services: {
     heroBackground: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/Logo-Luis-e1726117301126-1024x597.jpg",
@@ -215,42 +215,35 @@ export const ASSETS = {
       ]
     }
   },
-  
+
   // Gallery Page Specific Assets
   gallery: {
     heroBackground: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2024-09-02-at-9.53.34-AM-qu7pc42frfliz1ged13xjrbz3cet6qm0qctkeadopk.jpeg",
     items: [
-      // Embroidery
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/Cap-embroidery-24-qu7p4hlkbt5sswj2vqgvboldmtzmr4cecmbs9hon6g.jpeg", title: "Custom Cap Embroidery", category: "embroidery" },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/Cap-embroidery-21-qu7p4a2ut4vi80u03n7urqhovr0p1jijnl3wf9zsk8.jpeg", title: "Cap Embroidery Design", category: "embroidery" },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/Cap-embroidery-20-qu7p479c8mrn96y3k3zz297b3leleg7cn75fzg3z2w.jpeg", title: "Tajima Cap Stitching", category: "embroidery" },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/Cap-embroidery-19-qu7p45dnuyp2lz0tv36px9odwtnuz1zvyxuh0w6rfc.jpeg", title: "Custom Headwear Design", category: "embroidery" },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/Cap-embroidery-11-qu7p3niq940mhdqrrdgt3w6mmi3vwt0zkhg8wmx8pk.jpeg", title: "Detailed Logo Cap", category: "embroidery" },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/Sublimation-of-shirts-for-companies-45-qu7o9xue7ncbh4wj9j3dae42m0k6l92g5f1orqz9eg.jpeg", title: "Corporate Shirt Stitching", category: "embroidery" },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/Sublimation-of-shirts-for-companies-31-qu7o91vvra4kie6yg5a1xm6eewxpbjjkp0v6gcana0.jpeg", title: "Custom Polo Logo", category: "embroidery" },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/Sublimation-of-shirts-for-companies-19-qu7o8amk93395pajvbhvfb216qo24bjcx9y3jbf2ag.jpeg", title: "Team Apparel Embroidery", category: "embroidery" },
+      // Embroidery (Newly added pictures)
+      { src: "/images/WhatsApp Image 2026-06-12 at 3.14.22 PM.jpeg", title: "Custom Embroidery Design", category: "embroidery" },
+      { src: "/images/WhatsApp Image 2026-06-12 at 3.14.23 PM.jpeg", title: "Apparel Custom Embroidery", category: "embroidery" },
+      { src: "/images/WhatsApp Image 2026-06-12 at 3.14.23 PM (2).jpeg", title: "Embroidery Stitching Work", category: "embroidery" },
+      { src: "/images/WhatsApp Image 2026-06-12 at 3.14.24 PM.jpeg", title: "Detailed Thread Work", category: "embroidery" },
+      { src: "/images/WhatsApp Image 2026-06-12 at 3.14.24 PM (2).jpeg", title: "Hat Logo Embroidery", category: "embroidery" },
+      { src: "/images/WhatsApp Image 2026-06-12 at 3.14.25 PM.jpeg", title: "Polo Chest Embroidery", category: "embroidery" },
+      { src: "/images/WhatsApp Image 2026-06-12 at 3.14.26 PM (2).jpeg", title: "Tajima Machine Embroidery", category: "embroidery" },
 
-      // Printing
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/Stickers-for-companies-and-personalized-1-qu7of22rf6ciopgxdqq8v3mf1jc4hxdu6qwutze3iw.jpeg", title: "Company Sticker Prints", category: "printing" },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/Stickers-for-companies-and-personalized-4-qu7ofbh5bipdwt39uusik190ze1smwf5k1fpmr05so.jpeg", title: "Die-Cut Product Stickers", category: "printing" },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/Stickers-for-companies-and-personalized-7-qu7ofjxp110ytaqzhgg5oh46buw3k6cql7b2y8nm8o.jpeg", title: "Custom Vinyl Stickers", category: "printing" },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2024-09-02-at-9.53.01-AM-1-qu7pmkzpvzxiao8w821btm7tauszxd6du6f9u8uteg.jpeg", title: "Storefront Window Decals", category: "printing" },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2024-09-02-at-9.53.17-AM-4-qu7pmvbxz6bnudtvjoi831lvu3e1a1bfjllm4afhi0.jpeg", title: "Banner Prints for Events", category: "printing" },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2024-09-02-at-9.53.17-AM-6-qu7pmx7mcue8hlr58pbh814t0v4rpfiw7uwl2ucp5k.jpeg", title: "Outdoor Commercial Signage", category: "printing" },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2024-09-02-at-9.53.18-AM-3-qu7pn014xci3gfn1s8jcxif6t0qvciu388v1io8imw.jpeg", title: "Magnetic Truck Signs", category: "printing" },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2024-09-02-at-9.53.21-AM-5-qu7pn1wtb0ko3nkbh9cm2hy3zshlrx1jwi60h85qag.jpeg", title: "Custom Product Labels", category: "printing" },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2024-09-02-at-9.53.22-AM-6-qu7pn3shoon8qvhl6a5v7hh16k8c7b90krgzfs2xy0.jpeg", title: "Pantry Labels & Decals", category: "printing" },
+      // Printing (Newly added pictures)
+      { src: "/images/WhatsApp Image 2026-06-12 at 3.14.23 PM (1).jpeg", title: "Precision Print Job", category: "printing" },
+      { src: "/images/WhatsApp Image 2026-06-12 at 3.14.23 PM (3).jpeg", title: "Quality Screen Printing", category: "printing" },
+      { src: "/images/WhatsApp Image 2026-06-12 at 3.14.24 PM (1).jpeg", title: "High-Quality Sticker Print", category: "printing" },
+      { src: "/images/WhatsApp Image 2026-06-12 at 3.14.24 PM (3).jpeg", title: "Custom Banner Design", category: "printing" },
+      { src: "/images/WhatsApp Image 2026-06-12 at 3.14.25 PM (1).jpeg", title: "Corporate Apparel Print", category: "printing" },
+      { src: "/images/WhatsApp Image 2026-06-12 at 3.14.26 PM (1).jpeg", title: "Promotional Sticker Printing", category: "printing" },
+      { src: "/images/WhatsApp Image 2026-06-12 at 3.14.26 PM (3).jpeg", title: "Vehicle Wrap Printing", category: "printing" },
+      { src: "/images/WhatsApp Image 2026-06-12 at 3.14.27 PM.jpeg", title: "Custom Commercial Decals", category: "printing" },
 
-      // Videos
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/2026/06/1-1.mp4", title: "Embroidery Stitching Process", category: "video", isVideo: true },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/2026/06/1-2.mp4", title: "High-Speed Press Output", category: "video", isVideo: true },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/2026/06/1-3.mp4", title: "Decal Contour Cutting", category: "video", isVideo: true },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/2026/06/1-4.mp4", title: "Tajima Beanie Embroidery", category: "video", isVideo: true },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/2026/06/1-5.mp4", title: "Custom Graphic Sticker Production", category: "video", isVideo: true },
-      { src: "https://elherederoprintingllc.com/wp-content/uploads/2026/06/1-6.mp4", title: "Apparel Sublimation Heating", category: "video", isVideo: true }
+      // Videos (Newly added video)
+      { src: "/images/WhatsApp Video 2026-06-12 at 3.14.22 PM.mp4", title: "Digital Printing & Embroidery Showcase", category: "video", isVideo: true }
     ]
   },
-  
+
   // Contact Page Specific Assets
   contact: {
     heroBackground: "https://elherederoprintingllc.com/wp-content/uploads/2024/09/shape_Asset-10.png"
